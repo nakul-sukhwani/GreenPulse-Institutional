@@ -1,0 +1,10 @@
+Block,Energy Usage (kW),Time,Power Factor,Peak Demand
+Engineering Block,45,08:30:00,0.98,12
+Knowledge Center,12,09:15:00,0.95,5
+Campus Refectory,28,12:00:00,0.92,15
+Residential Zone A,65,19:00:00,0.88,20
+Admin Headquarters,15,10:30:00,0.96,8
+Physics Lab,88,14:20:00,0.98,22
+Computer Center,95,16:00:00,0.94,25
+Sports Complex,22,17:45:00,0.90,9
+Library,18,11:00:00,0.97,6
